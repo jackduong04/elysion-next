@@ -6,6 +6,12 @@ import Image from 'next/image';
 // Data
 import { SlideContent } from '@/app/data/pages-content/about/about';
 
+// Components
+import { Breadcrumbs } from '../Breadcrumbs';
+
+// SEO
+import { pages } from '../../lib/seo';
+
 interface AboutSlideProps {
   content: SlideContent;
   index: number;
@@ -43,6 +49,11 @@ export const AboutSlide = ({ content, index }: AboutSlideProps) => {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.6 }}
           >
+            {index === 0 && (
+              <div className="mb-6">
+                <Breadcrumbs page={pages.about} />
+              </div>
+            )}
             <span className="text-elysion-olive font-medium tracking-widest uppercase text-sm">
               {content.subtitle}
             </span>
@@ -77,8 +88,9 @@ export const AboutSlide = ({ content, index }: AboutSlideProps) => {
           <Image
             src={`${repo}${content.imageUrl}`}
             alt={content.title}
-            fill
-            className="object-cover"
+            width={1200}
+            height={900}
+            className="absolute inset-0 h-full w-full object-cover"
             sizes="(max-width: 768px) 100vw, 50vw"
             priority={index === 0}
           />

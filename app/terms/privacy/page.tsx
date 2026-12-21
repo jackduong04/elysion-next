@@ -1,3 +1,4 @@
+import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import { pageMetadata, pages } from '@/app/lib/seo';
 
 export const metadata = pageMetadata(pages.privacy);
@@ -8,6 +9,9 @@ export default function PrivacyPolicyPage() {
       <div className="mx-auto max-w-4xl px-6">
         {/* Header Section */}
         <header className="mb-16 border-b border-elysion-sand pb-10">
+          <div className="mb-8">
+            <Breadcrumbs page={pages.privacy} />
+          </div>
           <p className="text-elysion-olive text-sm font-medium uppercase tracking-[0.4em] mb-4">
             Legal
           </p>

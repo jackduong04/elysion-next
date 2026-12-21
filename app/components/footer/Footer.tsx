@@ -26,8 +26,9 @@ export const Footer = () => {
                 <Image
                   src={`${repo}/vectors/elysion_logo_light.svg`}
                   alt="Elysion Logo"
-                  fill
-                  className="object-contain"
+                  width={64}
+                  height={64}
+                  className="h-full w-full object-contain"
                 />
               </div>
               <span className="text-3xl font-semibold uppercase tracking-[0.3em] text-white">

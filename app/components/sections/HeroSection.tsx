@@ -2,13 +2,18 @@
 import type { HeroContent } from './types';
 
 type HeroSectionProps = {
+  breadcrumbs?: React.ReactNode;
   content: HeroContent;
   sectionId?: string;
 };
 
 const repo = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
-export function HeroSection({ content, sectionId = 'hero' }: HeroSectionProps) {
+export function HeroSection({
+  content,
+  sectionId = 'hero',
+  breadcrumbs,
+}: HeroSectionProps) {
   const { eyebrow, title, subtitle, cta, background } = content;
 
   return (
@@ -29,6 +34,7 @@ export function HeroSection({ content, sectionId = 'hero' }: HeroSectionProps) {
           justify-center px-6 py-24
         `}
       >
+        {breadcrumbs && <div className="mb-8">{breadcrumbs}</div>}
         <p className="text-lg font-semibold uppercase tracking-[0.35em] text-elysion-gold">
           {eyebrow}
         </p>
