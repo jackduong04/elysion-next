@@ -10,6 +10,11 @@ import ImageGallery from './components/image-gallery/ImageGallery';
 // Data
 import { homepageContent } from './data/pages-content/home';
 
+// SEO
+import { pageMetadata, pages } from './lib/seo';
+
+export const metadata = pageMetadata(pages.home);
+
 export default function Home() {
   const {
     hero,

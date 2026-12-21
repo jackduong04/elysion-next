@@ -8,6 +8,10 @@ import './globals.css';
 import { ConditionalNavBar } from './components/navbar/ConditionalNavBar';
 import { ConditionalContactForm } from './components/forms/ConditionalContactForm';
 import { ConditionalFooter } from './components/footer/ConditionalFooter';
+import { JsonLd } from './components/JsonLd';
+
+// SEO
+import { businessJsonLd } from './lib/seo';
 
 const displayFont = Playfair_Display({
   variable: '--font-display',
@@ -37,9 +41,6 @@ export const metadata: Metadata = {
   authors: [{ name: 'Elysion Landscaping' }],
   creator: 'Elysion Landscaping',
   metadataBase: new URL('https://elysion.co.nz'),
-  alternates: {
-    canonical: '/',
-  },
   openGraph: {
     type: 'website',
     locale: 'en_NZ',
@@ -50,7 +51,7 @@ export const metadata: Metadata = {
       'Nostalgic landscape design and modern outdoor living. We craft living sanctuaries that bridge the gap between human comfort and wild beauty.',
     images: [
       {
-        url: '/images/og-image.webp', // Need to make sure this exists or suggest creating it
+        url: '/images/og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Elysion Landscaping - Timeless Garden Design',
@@ -62,7 +63,7 @@ export const metadata: Metadata = {
     title: 'Elysion Landscaping | Timeless Garden Design',
     description:
       'Nostalgic landscape design and modern outdoor living in Auckland.',
-    images: ['/images/og-image.webp'],
+    images: ['/images/og-image.jpg'],
   },
   robots: {
     index: true,
@@ -81,6 +82,7 @@ export default function RootLayout({
       <body
         className={`${displayFont.variable} ${bodyFont.variable} antialiased`}
       >
+        <JsonLd data={businessJsonLd} />
         <ConditionalNavBar />
         {children}
         <ConditionalFooter />

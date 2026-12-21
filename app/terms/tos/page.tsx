@@ -1,10 +1,6 @@
-import type { Metadata } from 'next';
+import { pageMetadata, pages } from '@/app/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Terms of Service | Elysion Landscaping',
-  description:
-    'Our standard terms and conditions for landscaping and garden services.',
-};
+export const metadata = pageMetadata(pages.tos);
 
 export default function ToSPage() {
   return (

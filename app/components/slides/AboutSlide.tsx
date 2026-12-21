@@ -15,6 +15,7 @@ const repo = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 export const AboutSlide = ({ content, index }: AboutSlideProps) => {
   const isEven = index % 2 === 0;
+  const Heading = index === 0 ? 'h1' : 'h2';
 
   return (
     <div className="flex items-center justify-center h-full w-full snap-center snap-always pt-8">
@@ -45,9 +46,9 @@ export const AboutSlide = ({ content, index }: AboutSlideProps) => {
             <span className="text-elysion-olive font-medium tracking-widest uppercase text-sm">
               {content.subtitle}
             </span>
-            <h2 className="text-4xl md:text-6xl text-elysion-forest mt-2 font-display">
+            <Heading className="text-4xl md:text-6xl text-elysion-forest mt-2 font-display">
               {content.title}
-            </h2>
+            </Heading>
           </motion.div>
 
           <motion.p
