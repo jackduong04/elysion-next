@@ -1,3 +1,4 @@
+export { GuideSection } from './GuideSection';
 export { HeroSection } from './HeroSection';
 export {
   HomepageServicesSection,

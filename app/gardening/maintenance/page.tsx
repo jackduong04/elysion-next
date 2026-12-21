@@ -1,8 +1,11 @@
 // Data
 import { maintenanceContent } from '../../data/pages-content/gardening-children/maintenance';
+import { guides } from '@/app/data/pages-content/guides';
 
 // Components
+import { Breadcrumbs } from '@/app/components/Breadcrumbs';
 import {
+  GuideSection,
   HeroSection,
   ServicePageServicesSection,
 } from '../../components/sections';
@@ -19,11 +22,16 @@ export default function GardeningMaintenancePage() {
   return (
     <main className="bg-elysion-cream text-elysion-ink">
       <JsonLd data={serviceJsonLd(pages.maintenance)} />
-      <HeroSection content={hero} sectionId="hero" />
+      <HeroSection
+        content={hero}
+        sectionId="hero"
+        breadcrumbs={<Breadcrumbs page={pages.maintenance} tone="light" />}
+      />
       <ServicePageServicesSection
         content={servicesSection}
         sectionId="services"
       />
+      <GuideSection guide={guides.maintenance} />
     </main>
   );
 }

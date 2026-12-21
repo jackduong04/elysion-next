@@ -350,7 +350,8 @@ export default function ImageGallery({
                   <Image
                     src={`${repo}${item.imageSrc}`}
                     alt={item.alt}
-                    fill
+                    width={1200}
+                    height={900}
                     sizes="(max-width: 640px) 260px, (max-width: 768px) 320px, 360px"
                     className={`
                       h-full w-full object-cover transition duration-500 

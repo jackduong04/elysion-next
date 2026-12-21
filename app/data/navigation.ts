@@ -37,4 +37,5 @@ export const navigationConfig: NavItem[] = [
   { id: 'commercial', label: 'Commercial', href: '/commercial' },
   { id: 'design', label: 'Design', href: '/design' },
   { id: 'about', label: 'About', href: '/about' },
+  { id: 'contact', label: 'Contact', href: '/contact' },
 ];
