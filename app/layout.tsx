@@ -41,6 +41,9 @@ export const metadata: Metadata = {
   authors: [{ name: 'Elysion Landscaping' }],
   creator: 'Elysion Landscaping',
   metadataBase: new URL('https://elysion.co.nz'),
+  verification: {
+    google: 'yQ2ufgG6ccdLxkrIF4I4340_qGjNaficUg_hOJ_I1sM',
+  },
   openGraph: {
     type: 'website',
     locale: 'en_NZ',
