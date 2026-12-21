@@ -3,16 +3,16 @@ import type { LpContent } from '../../../components/lp/types';
 export const gardenMaintenanceContent: LpContent = {
   meta: {
     lp: 'garden-maintenance',
-    title: 'Garden Maintenance Auckland | Lawn Mowing & Hedge Trimming',
+    title: 'Regular Garden Maintenance | North Shore & Silverdale',
     description:
-      'Reliable garden maintenance across Silverdale and the North Shore — lawn mowing, hedge trimming, and tidy-ups. Get a free quote from Elysion Landscaping.',
+      'Regular garden maintenance across Silverdale and the North Shore — weekly, fortnightly, or monthly visits. Get a free quote from Elysion Landscaping.',
     canonical: '/lp/garden-maintenance',
   },
   hero: {
     eyebrow: 'Garden Maintenance',
-    title: 'Reliable garden maintenance across Silverdale and the North Shore',
+    title: 'Regular garden maintenance across Silverdale and the North Shore',
     subtitle:
-      'Lawn mowing, hedge trimming, and seasonal tidy-ups — handled on time, every time, by a local Auckland team.',
+      'Weeding, pruning, hedges, and garden beds — looked after weekly, fortnightly, or monthly by a local Auckland team.',
     background: '/images/maintenance-pg/hedge-trim01.webp',
     backgroundAlt: 'A freshly trimmed tall hedge along a garden border.',
   },
@@ -20,12 +20,12 @@ export const gardenMaintenanceContent: LpContent = {
     eyebrow: 'What we cover',
     title: 'Everything your garden needs, looked after',
     description:
-      'Regular or one-off — we keep your outdoor space tidy, healthy, and easy to enjoy.',
+      'Regular visits that keep your garden tidy, healthy, and easy to enjoy all year.',
     features: [
       {
-        icon: 'mower',
-        title: 'Lawn mowing',
-        description: 'Regular or one-off mowing, edged and cleaned up properly.',
+        icon: 'leaf',
+        title: 'Weeding and pruning',
+        description: 'Kept on top of at every visit, so the garden never gets away on you.',
       },
       {
         icon: 'hedge',
@@ -33,14 +33,14 @@ export const gardenMaintenanceContent: LpContent = {
         description: 'Crisp, even hedges shaped to keep their form as they grow.',
       },
       {
-        icon: 'leaf',
-        title: 'Garden tidy-ups',
-        description: 'Weeding, pruning, and clearing to reset an overgrown space.',
-      },
-      {
         icon: 'plant',
         title: 'Planting and beds',
         description: 'Fresh planting and bed care that keeps borders looking full.',
+      },
+      {
+        icon: 'mower',
+        title: 'Lawns and edges',
+        description: 'Mown and edged as part of your regular garden visits.',
       },
       {
         icon: 'tools',
@@ -98,13 +98,13 @@ export const gardenMaintenanceContent: LpContent = {
       },
       {
         src: '/images/maintenance-pg/dairy-flat02.webp',
-        alt: 'Maintained lawn and planted garden beds.',
+        alt: 'An Elysion team member trimming a large topiary at a Dairy Flat home.',
         caption: 'Dairy Flat',
       },
       {
-        src: '/images/maintenance-pg/henderson02.webp',
-        alt: 'Tidy lawn bordered by clipped plantings.',
-        caption: 'Henderson',
+        src: '/images/maintenance-pg/hedge-trim01.webp',
+        alt: 'A tall trimmed hedge above a clipped low hedge.',
+        caption: 'Hedge trimming',
       },
       {
         src: '/images/maintenance-pg/whenuapai01.webp',
@@ -125,7 +125,7 @@ export const gardenMaintenanceContent: LpContent = {
       {
         title: 'We agree a plan',
         description:
-          'Pick a one-off tidy-up or a regular schedule that suits you.',
+          'Choose weekly, fortnightly, or monthly visits to suit your garden.',
       },
       {
         title: 'We turn up and do it',
@@ -137,26 +137,31 @@ export const gardenMaintenanceContent: LpContent = {
   pricing: {
     eyebrow: 'Transparent pricing',
     line: 'Fair, upfront pricing with no surprises',
-    note: "Every garden is different, so we price each job on its own. Get a free quote and we'll give you a clear number to work with — no obligation.",
+    note: "Every garden is different, so we price each one on its own. Get a free quote and we'll give you a clear number to work with — no obligation.",
   },
   faq: {
     eyebrow: 'FAQ',
     title: 'Common questions',
     items: [
       {
-        question: 'How much is a one-off tidy-up?',
+        question: 'How much does regular maintenance cost?',
         answer:
-          'It depends on the size and condition of the garden. Send us a few details for a quick, no-obligation quote — most one-off tidy-ups are priced after a short look at the space.',
+          'It depends on the size and condition of the garden, and how often we visit. Send us a few details for a quick, no-obligation quote — we usually price it after a short look at the space.',
       },
       {
-        question: 'Do you do recurring maintenance contracts?',
+        question: 'How often do you visit?',
         answer:
-          'Yes. We offer weekly, fortnightly, and monthly schedules, as well as one-off visits. You can adjust or pause your schedule whenever you need.',
+          'We offer weekly, fortnightly, and monthly schedules. You can adjust or pause your schedule whenever you need.',
+      },
+      {
+        question: 'Do you do one-off jobs?',
+        answer:
+          'We focus on regular garden maintenance, so we don’t take on one-off tidy-ups or single lawn mows.',
       },
       {
         question: 'What areas do you cover?',
         answer:
-          "We cover Silverdale, the wider North Shore, and greater Auckland. If you're nearby, just ask and we'll let you know.",
+          "We cover Silverdale and the wider North Shore. If you're nearby, just ask and we'll let you know.",
       },
       {
         question: 'Are you insured?',
