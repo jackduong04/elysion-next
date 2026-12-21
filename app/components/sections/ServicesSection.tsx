@@ -94,7 +94,7 @@ export function HomepageServicesSection({
                 border-elysion-sand bg-elysion-sand p-6 shadow-xl transition duration-300
                 hover:-translate-y-1 hover:shadow-lg focus-within:-translate-y-1
               `}
-              href={`${repo}${service.href.replace('#services', `?service=${service.slug}#services`)}`}
+              href={`${repo}${service.href.replace('#services', `/?service=${service.slug}#services`)}`}
             >
               <div>
                 <p className="text-xs font-medium uppercase tracking-[0.3em] text-elysion-olive">

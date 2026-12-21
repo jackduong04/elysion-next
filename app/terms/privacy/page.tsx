@@ -1,9 +1,6 @@
-import type { Metadata } from 'next';
+import { pageMetadata, pages } from '@/app/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Privacy Policy | Elysion Landscaping',
-  description: 'How we collect, use, and protect your personal information.',
-};
+export const metadata = pageMetadata(pages.privacy);
 
 export default function PrivacyPolicyPage() {
   return (

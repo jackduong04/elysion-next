@@ -9,6 +9,12 @@ import {
   ProcessSection,
 } from '../components/sections';
 import BookSlider from '@/app/components/flip-book/BookSlider';
+import { JsonLd } from '@/app/components/JsonLd';
+
+// SEO
+import { pageMetadata, pages, serviceJsonLd } from '@/app/lib/seo';
+
+export const metadata = pageMetadata(pages.design);
 
 export default function DesignPage() {
   const { hero, servicesSection, highlightsSection, processSection } =
@@ -16,6 +22,7 @@ export default function DesignPage() {
 
   return (
     <main className="bg-elysion-cream text-elysion-ink">
+      <JsonLd data={serviceJsonLd(pages.design)} />
       <HeroSection content={hero} sectionId="hero" />
       <ServicePageServicesSection
         content={servicesSection}
